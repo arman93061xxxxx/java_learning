@@ -5,7 +5,7 @@ public class search_in_Strings {
 		String name = "arman" ;
 		char target = 'n';
 		System.out.println(search(name,target));
-        System.out.printn(Arrays.toString(name.toCharArray()));
+        System.out.println(Arrays.toString(name.toCharArray()));
 		
 	}
 	

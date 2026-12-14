@@ -8,9 +8,9 @@
       
 
 ## 3. ***Return type*** - If a function returning-string - return type *string*
-                                             -integer - return type *integer*
-                                             -char    - return type  *char*
-                (like just prints name )     -nothing  - return type *void*
+##                                               -integer - return type *integer*
+##                                               -char    - return type  *char*
+##                  (like just prints name )     -nothing  - return type *void*
 
 ## 4. **IN println - ln is like /n**
 
